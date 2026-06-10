@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IMGCleaner</string>
+    <string name="reviewed">Revisados</string>
+    <string name="remaining">Restantes</string>
+    <string name="trashed">En papelera</string>
+    <string name="undo">Deshacer</string>
+    <string name="trash">Papelera</string>
+    <string name="restore">Restaurar</string>
+    <string name="restore_all">Restaurar todo</string>
+    <string name="empty_trash">Vaciar papelera</string>
+    <string name="keep">Conservar</string>
+    <string name="delete">Eliminar</string>
+    <string name="all_done">¡Todo revisado!</string>
+    <string name="no_media">No se encontraron medios</string>
+    <string name="permission_required">Permisos requeridos</string>
+    <string name="grant_permission">Conceder permiso</string>
+    <string name="empty_trash_confirm">¿Vaciar papelera permanentemente?</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="item_trashed">Enviado a papelera</string>
+    <string name="item_restored">Restaurado</string>
+    <string name="trash_emptied">Papelera vaciada</string>
+    <string name="mute">Silenciar</string>
+    <string name="unmute">Activar sonido</string>
+</resources>

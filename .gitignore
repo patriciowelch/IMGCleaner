@@ -1,0 +1,25 @@
+# Build outputs
+build/
+app/build/
+*.apk
+*.aab
+*.aar
+
+# Local config
+local.properties
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iml
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# Logs
+*.logcat
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
